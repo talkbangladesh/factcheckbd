@@ -1,0 +1,3 @@
+- [ ] Repair admin sign-in redirects and recoverable permission checks.
+- [ ] Run regression tests and verify the public login flow.
+- [ ] Verify authenticated /admin access when Lovable Cloud is active (currently paused).

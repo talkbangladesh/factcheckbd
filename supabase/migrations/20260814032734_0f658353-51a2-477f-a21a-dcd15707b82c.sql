@@ -1,0 +1,1 @@
+DELETE FROM public.review_requests WHERE user_reason = 'This is an automated smoke test of the recheck request flow.';
